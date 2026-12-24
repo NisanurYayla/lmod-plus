@@ -1,0 +1,7 @@
+numpy
+scipy
+torch
+pillow
+matplotlib
+pytest
+ultralytics==8.4.251  # only for detect_val2017.py
